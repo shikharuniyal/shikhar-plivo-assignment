@@ -1,0 +1,14 @@
+<Response>
+   <GetInput
+      action="/otp-check"
+      method="POST"
+      inputType="dtmf"
+      numDigits="4">
+
+      <Speak>
+         Enter your 4 digit OTP
+      </Speak>
+
+   </GetInput>
+</Response>
+
